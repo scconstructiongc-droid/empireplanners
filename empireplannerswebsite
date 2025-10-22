@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Empire Planner | Planners That Build Your Empire</title>
+<style>
+    body { margin:0; font-family: 'Arial', sans-serif; background-color:#fff; color:#000;}
+    header { background:#000; color:#FFD700; padding:40px 20px; text-align:center;}
+    header h1 { margin:0; font-size:2.5em;}
+    header p { margin:5px 0 0 0; font-size:1.2em;}
+    nav { display:flex; justify-content:center; background:#111; padding:10px 0;}
+    nav a { color:#FFD700; margin:0 15px; text-decoration:none; font-weight:bold;}
+    nav a:hover { text-decoration:underline;}
+    section { padding:60px 20px; max-width:1200px; margin:auto;}
+    .products { display:flex; flex-wrap:wrap; justify-content:center; gap:40px;}
+    .product-card { border:1px solid #ddd; padding:20px; width:300px; text-align:center; transition:transform 0.3s;}
+    .product-card:hover { transform:scale(1.05);}
+    button { background:#FFD700; border:none; padding:15px 30px; cursor:pointer; font-weight:bold; margin-top:10px;}
+    footer { background:#000; color:#FFD700; padding:40px 20px; text-align:center;}
+    .newsletter input { padding:10px; width:60%; margin-right:10px;}
+    .newsletter button { padding:10px 20px;}
+    @media(max-width:768px){.products {flex-direction:column; align-items:center;}}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Empire Planner</h1>
+    <p>Planners That Build Your Empire</p>
+</header>
+
+<nav>
+    <a href="#products">Shop</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="products">
+    <h2 style="text-align:center;">Our Planners</h2>
+    <div class="products">
+        <div class="product-card">
+            <h3>Entrepreneur's Daily Planner</h3>
+            <p>Goal setting, to-do lists, daily habit tracker.</p>
+            <!-- Paste PayPal Buy Now button HTML for Daily Planner below -->
+            <div id="paypal-daily">
+                <!-- Example: <form ...>...</form> -->
+            </div>
+        </div>
+        <div class="product-card">
+            <h3>Entrepreneur's Weekly Planner</h3>
+            <p>Weekly overview, reflection, action steps.</p>
+            <!-- Paste PayPal Buy Now button HTML for Weekly Planner below -->
+            <div id="paypal-weekly">
+                <!-- Example: <form ...>...</form> -->
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="about">
+    <h2 style="text-align:center;">About Us</h2>
+    <p style="max-width:800px; margin:auto; text-align:center;">Empire Planner exists to empower entrepreneurs to plan, organize, and scale their businesses. Our Daily and Weekly Planners are designed to keep you focused and motivated.</p>
+</section>
+
+<section id="contact">
+    <h2 style="text-align:center;">Contact Us</h2>
+    <p style="text-align:center;">Email: <a href="mailto:youremail@example.com">youremail@example.com</a></p>
+    <div class="newsletter" style="text-align:center; margin-top:20px;">
+        <input type="email" placeholder="Enter your email to get free tips">
+        <button>Subscribe</button>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 Empire Planner | Follow us on Instagram, LinkedIn</p>
+</footer>
+
+<script>
+    // Smooth scroll for nav
+    document.querySelectorAll('nav a').forEach(link => {
+        link.addEventListener('click', e => {
+            e.preventDefault();
+            document.querySelector(link.getAttribute('href')).scrollIntoView({behavior:'smooth'});
+        });
+    });
+</script>
+
+</body>
+</html>
